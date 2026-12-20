@@ -1,0 +1,29 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+ul{
+  list-style-type: none;
+  margin:10;
+  padding:10;
+  width: 400px;
+  overflow:hidden;
+  height:200px;
+  font-size: 32px;
+}
+li{
+display: block;
+  float:left;
+  color:red;
+  background-color: blue;
+  padding: 20px 50px;
+}
+li a{
+  color:;
+  text-decoration: none;
+  display:block;
+}
+li a:hover{
+  color:green;
+  background-color: yellow;
+}
